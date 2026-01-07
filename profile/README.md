@@ -3,3 +3,5 @@
 
   Go to our [Twitter (X)](https://x.com/serenitylint) and to our [documentation](https://docs-blond.vercel.app/).
 </div>
+
+![banner](/assets/banner.png)
